@@ -1,6 +1,6 @@
 # Tools
 
-* GoBuster ([Your First Hack](https://github.com/JoeyTaubert/TryHackMe/wiki/Jr-Pen-Tester#your-first-hack))
+* GoBuster ([Your First Hack](https://github.com/yodelsef/TryHackMe/wiki/Jr-Pen-Tester#your-first-hack))
 <p> This tool was used to expose the available public facing websites under a domain.
 
 * Pen Tests Rules of Engagement by SANS ([Link](https://sansorg.egnyte.com/dl/bF4I3yCcnt/?))
